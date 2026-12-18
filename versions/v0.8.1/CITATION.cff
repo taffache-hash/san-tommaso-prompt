@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use or adapt this prompt, cite this specific release using its Zenodo version DOI once assigned."
+title: "SAN TOMMASO: A Single Integrated Prompt for Source-Traceable Scientific Manuscript Auditing"
+version: "0.8.1"
+type: software
+license: CC-BY-4.0
+authors:
+- family-names: Taffache
+  given-names: Paolo
+abstract: "Experimental, unvalidated single master prompt for source-traceable draft audits across 17 domains, including bidirectional evidence auditing and integrated post-audit self-review. No empirical performance claim is made."
+keywords:
+- research integrity
+- manuscript auditing
+- large language models
+- source verification
+- human-in-the-loop
+- experimental prompt
+- reproducibility
+
